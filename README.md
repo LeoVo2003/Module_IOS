@@ -4,8 +4,8 @@ Personal mirror of duyvinh09's "All In One" Shadowrocket module. The original re
 
 ## Import
 
-- **Module (.sgmodule):** https://raw.githubusercontent.com/LeoVo2003/Module_IOS/refs/heads/main/All_In_One.sgmodule
-- **Config (.conf):** https://raw.githubusercontent.com/LeoVo2003/Module_IOS/refs/heads/main/All_In_One.conf
+- **Module (.sgmodule):** https://raw.githubusercontent.com/nebisme/Module_IOS/refs/heads/main/All_In_One.sgmodule
+- **Config (.conf):** https://raw.githubusercontent.com/nebisme/Module_IOS/refs/heads/main/All_In_One.conf
 
 In Shadowrocket: Configuration → Modules → + → paste the .sgmodule link (or import the .conf as a full config).
 
